@@ -39,4 +39,4 @@ The helpers live in [`src/vlm_lab`](src/vlm_lab): CLIP embeddings and zero-shot 
 
 ## Background
 
-I wrote this after the [OpenCV University](https://opencv.org/university/) *Vision Language Models Bootcamp* (certificate of excellence, 98%). The code and notebooks in this repository are my own write-up, not course material.
+I wrote this after the [OpenCV University](https://opencv.org/university/) *Vision Language Models Bootcamp* (certificate of excellence, 98%). The code and notebooks in this repository are my own write-up but inspired from the course material.
